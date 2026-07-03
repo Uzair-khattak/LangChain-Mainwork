@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+.venv/
+env/
+langchain-work/
+
+# VS Code
+.vscode/
+
+# Environment Variables
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Chroma Database
+chroma_db/
+
+# FAISS
+*.faiss
+*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
